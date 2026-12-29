@@ -52,6 +52,53 @@ It provides community-based outage information and helps users understand the cu
 ## Live Website
 https://santhiya.freepage.cc
 
+## System Modules
+
+PowerWatch consists of the following modules:
+
+1. **User Management Module** – Handles user registration, login and account management.
+2. **Interruption Reporting Module** – Allows users to report unexpected electricity interruptions.
+3. **Community Confirmation Module** – Collects community reports and confirmations about interruption status.
+4. **Area Monitoring Module** – Displays interruption information based on users' followed areas.
+5. **Map Module** – Provides a map-based view of interruption areas.
+6. **Notification Module** – Provides updates about reported interruptions and possible restoration.
+7. **Analytics Module** – Displays interruption-related information and statistics.
+8. **Admin Module** – Provides administrative access to manage the system.
+
+## How the System Works
+
+1. Users register and log in to PowerWatch.
+2. Users select and follow their preferred areas.
+3. Users submit reports when unexpected power interruptions occur.
+4. Other community members can provide confirmations and status updates.
+5. The system displays interruption information and community feedback.
+6. Users receive notifications about relevant updates.
+
+## Testing Summary
+
+The main system features were tested to check their functionality and usability.
+
+- Home page and navigation
+- User registration and login
+- Dashboard
+- Interruption reporting
+- Community confirmation and voting
+- Notifications
+- Interactive map
+- Area preferences
+- Admin access protection
+- Desktop and mobile compatibility
+
+**Testing Result:** The main features were checked and worked as expected during testing.
+
+## Future Enhancements
+
+- Improved restoration time estimation.
+- More accurate interruption status monitoring.
+- Enhanced map visualisation.
+- Improved notification services.
+- Additional performance and security improvements.
+
 ## Developer
 BICT (Hons) Undergraduate  
 University of Vavuniya  
